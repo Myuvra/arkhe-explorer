@@ -1,0 +1,106 @@
+{
+  "agent_assessment": {
+    "reasons": [
+      "The proposal directly repairs observed broken entry paths instead of inventing a new spell for an existing documentation responsibility.",
+      "It preserves LICENSE and NOTICE bytes exactly as received and keeps the intentional personal-manifest exclusion visible.",
+      "The spell catalog is derived from active registry nodes and the runtime guide matches the installed CLI help."
+    ],
+    "reservations": [
+      "The source NOTICE contains distribution-context links that are preserved byte-for-byte and may not resolve from its installed location.",
+      "The spellbook is intentionally a short routing catalog; canonical spell contracts remain the authoritative definitions.",
+      "This proposal repairs only the bounded reception/discovery surface examined by the first Saturia run."
+    ],
+    "status": "supported-with-conditions"
+  },
+  "approval": {
+    "at": "2026-12-04T23:31:49+00:00",
+    "by": "Miyu",
+    "digest": "a4679d5f40df22f71f8f6efe801db4724cf044ad8bf0816901e094a8854775dc",
+    "evidence": "Aprobación explícita en la conversación activa: 'sip' al digest refrescado a4679d5f40df22f71f8f6efe801db4724cf044ad8bf0816901e094a8854775dc.",
+    "scope": "This exact proposal only; no future, remote or host permissions implied."
+  },
+  "changes": [
+    {
+      "after_hash": "335096a76666f70ecee22fb7b65a1c968620305ccc804b5600f6e3650c310b5c",
+      "before_hash": null,
+      "enrollment_reason": "The received license is a legally significant provenance record linked by the active entry surface and must remain byte-verifiable.",
+      "path": ".agents/nyamagia/LICENSE",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Place the byte-preserved MIT license where the active Nyamagia index promises it."
+    },
+    {
+      "after_hash": "dbd019dfdfb350feff8d83debccb3cb20876836c4442547cecf0ff660a25d652",
+      "before_hash": null,
+      "enrollment_reason": "The received notice records authorship, distribution scope and preservation requirements and is linked by the active entry surface.",
+      "path": ".agents/nyamagia/NOTICE.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Place the byte-preserved provenance and attribution notice where the active index promises it."
+    },
+    {
+      "after_hash": "00386665638596087cb5517b7032c3b4e24a572698cfc40cfba9f94655db1945",
+      "before_hash": null,
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/SPELLBOOK.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Add the short catalog promised by INDEX, generated from active spell nodes without granting authority."
+    },
+    {
+      "after_hash": "d8324d242cad8fdc5e62ebd5393ded9862c53f5c2fec427bf0f7bb8cc6f0d891",
+      "before_hash": null,
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/tools/README.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Document the installed runtime commands, proposal lifecycle, recovery path and integrity limits."
+    },
+    {
+      "after_hash": "d7d2866bc70a79b591ff0d3c1d1db4c4df92ce123c93b44933a806ea82363ea4",
+      "before_hash": "df8516a2d51077f2981224679b55e9aba69d61cb7ea35f9fdbca39a44b552aa4",
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/INDEX.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Replace the dead personal-manifest reference with the receiving identity while retaining the philosophy source."
+    },
+    {
+      "after_hash": "3ced8d3c3bd66104b46628da38256ddb974f62d0f83f727f3f76bd732d5ecac8",
+      "before_hash": "2e5ce54994c0aeb2b27314968b67f2630909682400fbc4a396428db801850edf",
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/workflows/adoption.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Make reception consult the receiving workspace identity and explicitly preserve the manifest exclusion."
+    },
+    {
+      "after_hash": "5070048abe8de8ea21057731834e1491ebda038d226009acf7b9cae16dd303ad",
+      "before_hash": "3ba9c3f6fc3c33766284f7fb174f4e3cb171c4e549ba71973c9067f92856c03c",
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/registry.json",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Register the restored provenance records, catalog, runtime guide and their typed entry relationships."
+    }
+  ],
+  "decision_group": "received-nyamagia-entry-surface-completeness",
+  "id": "P-68e58229203a429e",
+  "impact": "If separately authorized, this preserves the received license and notice bytes at their promised local paths, replaces stale personal-manifest references with the receiving workspace identity, adds a registry-derived short spell catalog and a runtime guide, and registers those active documents. It changes no spell authority and activates no harvested candidate.",
+  "mode": "evolve",
+  "reason": "Saturia's first bounded run found six broken local links in the active index and adoption workflow. The seed scrub ledger confirms that the personal manifesto was deliberately excluded, while the manifest declares LICENSE and NOTICE as traveling files. SPELLBOOK.md and tools/README.md are active documented dependencies but were absent from the seed tree and exclusion ledger.",
+  "schema": "nyamagia.decision/v2",
+  "template_review": {
+    "assessment": "No contract, ticket or roadmap template is affected. The proposal repairs entry documentation and received provenance files while retaining the existing adoption and proposal semantics.",
+    "paths": []
+  },
+  "title": "Complete the received Nyamagia entry surface",
+  "unresolved_drift": []
+}

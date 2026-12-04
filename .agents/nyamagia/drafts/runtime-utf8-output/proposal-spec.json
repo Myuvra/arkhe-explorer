@@ -1,0 +1,43 @@
+{
+  "schema": "nyamagia.proposal-spec/v2",
+  "title": "Make Nyamagia CLI output UTF-8 safe on Windows",
+  "reason": "Saturia's third pass invoked `review` for a current proposal containing the character ō. On this Windows host, nyamagia.py attempted to write ensure_ascii=False JSON through the legacy charmap stream and returned an encoding error instead of the review. The same risk applies to raw spell and Mermaid output.",
+  "impact": "If separately authorized, nyamagia.py configures stdout and stderr for UTF-8 with backslash replacement before parsing and printing commands. It changes transport encoding only; proposal contents, hashes, command authority and file writes remain unchanged.",
+  "decision_group": "nyamagia-runtime-windows-utf8-output",
+  "evidence": [
+    {
+      "source": "Observed command: python .agents/nyamagia/tools/nyamagia.py --repo . review --id P-4ee6ff1dea414036",
+      "observation": "The command returned a charmap codec error for U+014D while printing reviewed content.",
+      "limit": "The failure was observed on this Windows process configuration; other terminals may already expose UTF-8 streams."
+    },
+    {
+      "source": ".agents/nyamagia/tools/nyamagia.py",
+      "observation": "The CLI prints raw spell text, Mermaid and ensure_ascii=False JSON without configuring stdout or stderr encoding.",
+      "limit": "Changing stream encoding does not guarantee that every external consumer renders UTF-8 glyphs correctly; it prevents the CLI from failing to emit them."
+    }
+  ],
+  "template_review": {
+    "paths": [],
+    "assessment": "No contract or document template changes. The runtime continues to emit the same semantic content and digests."
+  },
+  "changes": [
+    {
+      "path": ".agents/nyamagia/tools/nyamagia.py",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/runtime-utf8-output/nyamagia.py",
+      "summary": "Configure stdout and stderr as UTF-8 before emitting Unicode contracts and JSON on Windows."
+    }
+  ],
+  "agent_assessment": {
+    "status": "supported-with-conditions",
+    "reasons": [
+      "The failure is directly reproduced by a current reviewed proposal and blocks ordinary inspection.",
+      "Configuring both output streams fixes raw text and JSON paths with one localized transport change.",
+      "Backslash replacement preserves a printable diagnostic even if a future stream rejects a character."
+    ],
+    "reservations": [
+      "The first reproduction occurred while PowerShell consumed the command output; validation should cover both direct capture and ordinary terminal use.",
+      "The fix does not change the encoding of files, only process output streams."
+    ]
+  }
+}

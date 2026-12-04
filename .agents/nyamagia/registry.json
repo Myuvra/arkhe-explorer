@@ -1,0 +1,1994 @@
+{
+  "edges": [
+    {
+      "from": "ENTRY-CODEX",
+      "relation": "adapts",
+      "status": "active",
+      "to": "NY-INDEX"
+    },
+    {
+      "from": "ENTRY-CODEX",
+      "relation": "depends_on",
+      "status": "active",
+      "to": "CO-BRIDGE"
+    },
+    {
+      "from": "ENTRY-CODEX",
+      "relation": "depends_on",
+      "status": "active",
+      "to": "ROLE-ORCHESTRATOR"
+    },
+    {
+      "from": "NY-ADOPTION",
+      "relation": "authorizes",
+      "status": "active",
+      "to": "NY-PREFERENCES"
+    },
+    {
+      "from": "NY-ADOPTION",
+      "relation": "authorizes",
+      "status": "active",
+      "to": "MEM-IDENTITY"
+    },
+    {
+      "from": "MEM-IDENTITY",
+      "relation": "documents",
+      "status": "active",
+      "to": "ROLE-ORCHESTRATOR"
+    },
+    {
+      "from": "AD-CODEX-SAVIA",
+      "relation": "adapts",
+      "status": "active",
+      "to": "ROLE-ORCHESTRATOR"
+    },
+    {
+      "from": "AN-SK-NYAMAGIA-SATURIA",
+      "relation": "adapts",
+      "status": "active",
+      "to": "SP-SATURIA"
+    },
+    {
+      "from": "SP-SATURIA",
+      "relation": "invokes",
+      "status": "active",
+      "to": "SP-GERMINIA"
+    },
+    {
+      "from": "SP-SATURIA",
+      "relation": "depends_on",
+      "status": "active",
+      "to": "WF-PROSPECCION"
+    },
+    {
+      "from": "SP-SATURIA",
+      "relation": "reads",
+      "status": "active",
+      "to": "TE-GRAPH-GROWTH-LIMIT"
+    },
+    {
+      "from": "SP-SATURIA",
+      "relation": "reads",
+      "status": "active",
+      "to": "TE-UNDEAD-LOOPS"
+    },
+    {
+      "from": "NY-INDEX",
+      "relation": "reads",
+      "status": "active",
+      "to": "NY-LICENSE"
+    },
+    {
+      "from": "NY-INDEX",
+      "relation": "reads",
+      "status": "active",
+      "to": "NY-NOTICE"
+    },
+    {
+      "from": "NY-INDEX",
+      "relation": "reads",
+      "status": "active",
+      "to": "NY-SPELLBOOK"
+    },
+    {
+      "from": "NY-INDEX",
+      "relation": "reads",
+      "status": "active",
+      "to": "TOOL-README"
+    },
+    {
+      "from": "WF-ADOPTION",
+      "relation": "reads",
+      "status": "active",
+      "to": "MEM-IDENTITY"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "AD-CODEX-ARCHIVISTA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-archivista.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-ARQUITECTA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-arquitecta.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-ARTIFICE",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-artifice.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-CARTOGRAFA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-cartografa.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-GUARDIANA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-guardiana.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-REVISORA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-revisora.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AD-CODEX-SAVIA",
+      "kind": "adapter",
+      "path": ".codex/agents/nyamagia-savia.toml",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-ASPNET-ENDPOINT",
+      "kind": "adapter",
+      "path": ".claude/skills/aspnet-endpoint/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-ASPNET-ENDPOINT-EN",
+      "kind": "translation",
+      "path": ".claude/skills/aspnet-endpoint/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-BUG-REPRODUCER",
+      "kind": "adapter",
+      "path": ".claude/skills/bug-reproducer/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-BUG-REPRODUCER-EN",
+      "kind": "translation",
+      "path": ".claude/skills/bug-reproducer/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-CONVENTIONS-EXTRACTOR",
+      "kind": "adapter",
+      "path": ".claude/skills/conventions-extractor/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-CONVENTIONS-EXTRACTOR-EN",
+      "kind": "translation",
+      "path": ".claude/skills/conventions-extractor/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-DEPENDENCY-UPGRADE",
+      "kind": "adapter",
+      "path": ".claude/skills/dependency-upgrade/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-DEPENDENCY-UPGRADE-EN",
+      "kind": "translation",
+      "path": ".claude/skills/dependency-upgrade/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-DOC-SYNC",
+      "kind": "adapter",
+      "path": ".claude/skills/doc-sync/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-DOC-SYNC-EN",
+      "kind": "translation",
+      "path": ".claude/skills/doc-sync/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EF-MIGRATION",
+      "kind": "adapter",
+      "path": ".claude/skills/ef-migration/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EF-MIGRATION-EN",
+      "kind": "translation",
+      "path": ".claude/skills/ef-migration/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EPIC-PROMOTE",
+      "kind": "adapter",
+      "path": ".claude/skills/epic-promote/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EPIC-PROMOTE-EN",
+      "kind": "translation",
+      "path": ".claude/skills/epic-promote/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EVENTUOUS-AGGREGATE",
+      "kind": "adapter",
+      "path": ".claude/skills/eventuous-aggregate/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-EVENTUOUS-AGGREGATE-EN",
+      "kind": "translation",
+      "path": ".claude/skills/eventuous-aggregate/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-FLAKY-TEST-STABILIZER",
+      "kind": "adapter",
+      "path": ".claude/skills/flaky-test-stabilizer/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-FLAKY-TEST-STABILIZER-EN",
+      "kind": "translation",
+      "path": ".claude/skills/flaky-test-stabilizer/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-NULLABLE-HYGIENE",
+      "kind": "adapter",
+      "path": ".claude/skills/nullable-hygiene/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SAFE-RENAME",
+      "kind": "adapter",
+      "path": ".claude/skills/safe-rename/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SAFE-RENAME-EN",
+      "kind": "translation",
+      "path": ".claude/skills/safe-rename/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SECURITY-REVIEW",
+      "kind": "adapter",
+      "path": ".claude/skills/security-review/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SECURITY-REVIEW-EN",
+      "kind": "translation",
+      "path": ".claude/skills/security-review/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SKILL-AUTHOR",
+      "kind": "adapter",
+      "path": ".claude/skills/skill-author/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SKILL-AUTHOR-EN",
+      "kind": "translation",
+      "path": ".claude/skills/skill-author/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SYNC-AND-VERIFY",
+      "kind": "adapter",
+      "path": ".claude/skills/sync-and-verify/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-SYNC-AND-VERIFY-EN",
+      "kind": "translation",
+      "path": ".claude/skills/sync-and-verify/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-TEST-AUTHOR",
+      "kind": "adapter",
+      "path": ".claude/skills/test-author/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-CLAUDE-TEST-AUTHOR-EN",
+      "kind": "translation",
+      "path": ".claude/skills/test-author/SKILL.en.md",
+      "status": "inactive",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-ASPNET-ENDPOINT",
+      "kind": "skill",
+      "path": ".agents/skills/aspnet-endpoint/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-ASPNET-ENDPOINT-EN",
+      "kind": "translation",
+      "path": ".agents/skills/aspnet-endpoint/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-BUG-REPRODUCER",
+      "kind": "skill",
+      "path": ".agents/skills/bug-reproducer/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-BUG-REPRODUCER-EN",
+      "kind": "translation",
+      "path": ".agents/skills/bug-reproducer/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-CONVENTIONS-EXTRACTOR",
+      "kind": "skill",
+      "path": ".agents/skills/conventions-extractor/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-CONVENTIONS-EXTRACTOR-EN",
+      "kind": "translation",
+      "path": ".agents/skills/conventions-extractor/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-DEPENDENCY-UPGRADE",
+      "kind": "skill",
+      "path": ".agents/skills/dependency-upgrade/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-DEPENDENCY-UPGRADE-EN",
+      "kind": "translation",
+      "path": ".agents/skills/dependency-upgrade/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-DOC-SYNC",
+      "kind": "skill",
+      "path": ".agents/skills/doc-sync/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-DOC-SYNC-EN",
+      "kind": "translation",
+      "path": ".agents/skills/doc-sync/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-EF-MIGRATION",
+      "kind": "skill",
+      "path": ".agents/skills/ef-migration/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-EF-MIGRATION-EN",
+      "kind": "translation",
+      "path": ".agents/skills/ef-migration/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-EPIC-PROMOTE",
+      "kind": "adapter",
+      "path": ".agents/skills/epic-promote/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-EVENTUOUS-AGGREGATE",
+      "kind": "skill",
+      "path": ".agents/skills/eventuous-aggregate/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-EVENTUOUS-AGGREGATE-EN",
+      "kind": "translation",
+      "path": ".agents/skills/eventuous-aggregate/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-FLAKY-TEST-STABILIZER",
+      "kind": "skill",
+      "path": ".agents/skills/flaky-test-stabilizer/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-FLAKY-TEST-STABILIZER-EN",
+      "kind": "translation",
+      "path": ".agents/skills/flaky-test-stabilizer/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-NULLABLE-HYGIENE",
+      "kind": "adapter",
+      "path": ".agents/skills/nullable-hygiene/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-NYAMAGIA-SATURIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-saturia/SKILL.md",
+      "status": "active",
+      "summary": "Host adapter for bounded fixed-point Germinia runs."
+    },
+    {
+      "id": "AN-SK-SAFE-RENAME",
+      "kind": "skill",
+      "path": ".agents/skills/safe-rename/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SAFE-RENAME-EN",
+      "kind": "translation",
+      "path": ".agents/skills/safe-rename/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SECURITY-REVIEW",
+      "kind": "skill",
+      "path": ".agents/skills/security-review/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SECURITY-REVIEW-EN",
+      "kind": "translation",
+      "path": ".agents/skills/security-review/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SKILL-AUTHOR",
+      "kind": "skill",
+      "path": ".agents/skills/skill-author/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SKILL-AUTHOR-EN",
+      "kind": "translation",
+      "path": ".agents/skills/skill-author/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-SYNC-AND-VERIFY",
+      "kind": "adapter",
+      "path": ".agents/skills/sync-and-verify/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia adapter imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-TEST-AUTHOR",
+      "kind": "skill",
+      "path": ".agents/skills/test-author/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "AN-SK-TEST-AUTHOR-EN",
+      "kind": "translation",
+      "path": ".agents/skills/test-author/SKILL.en.md",
+      "status": "active",
+      "summary": "Nyamagia translation imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "CO-BRIDGE",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/bridge.md",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "CO-EVOLUTION",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/evolution.md",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "CO-PHILOSOPHY",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/philosophy.md",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "CO-PRIVACY",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/privacy.md",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "DOC-GRAMATICA-RELACIONAL",
+      "kind": "guidance",
+      "path": "docs/research/gramatica-relacional.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "DOC-LIVING-DOCS",
+      "kind": "guidance",
+      "path": "docs/maintenance/living-docs.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "DOC-NYAMAGIA-CONJUROS",
+      "kind": "guidance",
+      "path": "docs/architecture/nyamagia-conjuros.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "DOC-ROADMAP-KIT",
+      "kind": "guidance",
+      "path": "docs/maintenance/roadmap-kit.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ENTRY-CODEX",
+      "kind": "adapter",
+      "path": "AGENTS.md",
+      "status": "active",
+      "summary": "Active Codex workspace entry point for Savia and Nyamagia."
+    },
+    {
+      "id": "MEM-DNA",
+      "kind": "record",
+      "path": ".agents/nyamagia/memory/DNA.md",
+      "status": "active",
+      "summary": "Nyamagia record imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "MEM-IDENTITY",
+      "kind": "narrative",
+      "path": ".agents/nyamagia/memory/IDENTITY.md",
+      "status": "active",
+      "summary": "Nyamagia narrative imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "MEM-JOURNAL",
+      "kind": "narrative",
+      "path": ".agents/nyamagia/memory/JOURNAL.md",
+      "status": "active",
+      "summary": "Nyamagia narrative imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "NY-ADOPTION",
+      "kind": "decision",
+      "path": ".agents/nyamagia/adoption.json",
+      "status": "active",
+      "summary": "Initial reviewed reception, identity choice and activation record."
+    },
+    {
+      "id": "NY-ETYMOLOGY",
+      "kind": "lexicon",
+      "path": ".agents/nyamagia/ETYMOLOGY.md",
+      "status": "active",
+      "summary": "Nyamagia lexicon imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "NY-GRAMMAR",
+      "kind": "grammar",
+      "path": ".agents/nyamagia/GRAMMAR.md",
+      "status": "active",
+      "summary": "Nyamagia grammar imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "NY-INDEX",
+      "kind": "index",
+      "path": ".agents/nyamagia/INDEX.md",
+      "status": "active",
+      "summary": "Nyamagia index imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "NY-LICENSE",
+      "kind": "license",
+      "path": ".agents/nyamagia/LICENSE",
+      "status": "active",
+      "summary": "Byte-preserved MIT license received with the Nyamagia seed."
+    },
+    {
+      "id": "NY-NOTICE",
+      "kind": "notice",
+      "path": ".agents/nyamagia/NOTICE.md",
+      "status": "active",
+      "summary": "Byte-preserved provenance and attribution notice received with the Nyamagia seed."
+    },
+    {
+      "id": "NY-PREFERENCES",
+      "kind": "contract",
+      "path": ".agents/nyamagia/preferences.json",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "NY-REGISTRY",
+      "kind": "registry",
+      "path": ".agents/nyamagia/registry.json",
+      "status": "active",
+      "summary": "Active relationship registry reconstructed from the verified seed manifest."
+    },
+    {
+      "id": "NY-SPELLBOOK",
+      "kind": "index",
+      "path": ".agents/nyamagia/SPELLBOOK.md",
+      "status": "active",
+      "summary": "Short catalog of active spell contracts."
+    },
+    {
+      "id": "RE-CHARACTER-INSTANCE-PORTABLE",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/character-instance-portable.md",
+      "status": "active",
+      "summary": "Nyamagia realema imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RE-OBSERVATION-NOT-INCORPORATION",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/observation-not-incorporation.md",
+      "status": "active",
+      "summary": "Nyamagia realema imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RE-REVIEWABLE-CHANGE",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/reviewable-change.md",
+      "status": "active",
+      "summary": "Nyamagia realema imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RE-SITUATED-CONTINUITY",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/situated-continuity.md",
+      "status": "active",
+      "summary": "Nyamagia realema imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RE-SYSTEMS-THINKING",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/systems-thinking.md",
+      "status": "active",
+      "summary": "Nyamagia realema imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-CONFIG",
+      "kind": "tool",
+      "path": "scripts/roadmap-kit-config.psm1",
+      "status": "active",
+      "summary": "Nyamagia tool imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-CONTRACT",
+      "kind": "contract",
+      "path": "roadmaps/AGENTS.md",
+      "status": "active",
+      "summary": "Nyamagia contract imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-DOCS-TOOL",
+      "kind": "tool",
+      "path": "scripts/docs.ps1",
+      "status": "active",
+      "summary": "Nyamagia tool imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-ARCHIVIST",
+      "kind": "role",
+      "path": ".agents/roles/archivist.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-GUIDE",
+      "kind": "guidance",
+      "path": ".agents/roles/README.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-IMPLEMENTER",
+      "kind": "role",
+      "path": ".agents/roles/implementer.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-PORTFOLIO-CURATOR",
+      "kind": "role",
+      "path": ".agents/roles/portfolio-curator.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-RESEARCHER",
+      "kind": "role",
+      "path": ".agents/roles/researcher.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-ROLE-VERIFIER",
+      "kind": "role",
+      "path": ".agents/roles/verifier.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-SK-ROADMAP-CLOSE",
+      "kind": "skill",
+      "path": ".kerberos/skills/roadmap-close/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-SK-ROADMAP-EXECUTE",
+      "kind": "skill",
+      "path": ".kerberos/skills/roadmap-execute/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-SK-ROADMAP-TRIAGE",
+      "kind": "skill",
+      "path": ".kerberos/skills/roadmap-triage/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-SK-ROADMAP-VERIFY",
+      "kind": "skill",
+      "path": ".kerberos/skills/roadmap-verify/SKILL.md",
+      "status": "inactive",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-TOOL",
+      "kind": "tool",
+      "path": "scripts/roadmap.ps1",
+      "status": "active",
+      "summary": "Nyamagia tool imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-TPL-CLOSEOUT",
+      "kind": "template",
+      "path": "roadmaps/templates/CLOSEOUT.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-TPL-ROADMAP",
+      "kind": "template",
+      "path": "roadmaps/templates/ROADMAP.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-TPL-TASK",
+      "kind": "template",
+      "path": "roadmaps/templates/TASK.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-WF-CLOSEOUT",
+      "kind": "workflow",
+      "path": "roadmaps/workflows/roadmap-closeout.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-WF-DELIVERY",
+      "kind": "workflow",
+      "path": "roadmaps/workflows/roadmap-delivery.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-WF-RESEARCH",
+      "kind": "workflow",
+      "path": "roadmaps/workflows/roadmap-research.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "RK-WF-TRIAGE",
+      "kind": "workflow",
+      "path": "roadmaps/workflows/roadmap-triage.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-ARCHIVISTA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/archivista.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-ARQUITECTA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/arquitecta.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-ARTIFICE",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/artifice.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-CARTOGRAFA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/cartografa.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-GUARDIANA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/guardiana.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-ORCHESTRATOR",
+      "kind": "role",
+      "path": ".agents/nyamagia/contracts/personality.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "ROLE-REVISORA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/revisora.md",
+      "status": "active",
+      "summary": "Nyamagia role imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-CONCORDIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-concordia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-CONSECRALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-consecralia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-ESPORIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-esporia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-ESTRATIGRAFIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-estratigrafia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-FERRALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-ferralia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-FIRMALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-firmalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-GERMINIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-germinia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-GLOSARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-glosaria/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-GREGARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-gregaria/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-HARVEST-CARNIVAL",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-harvest-carnival/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-MATRICIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-matricia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-METABOLIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-metabolia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-MNEMOSIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-mnemosia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-MORALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-moralia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-NEXALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-nexalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-NIHILARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-nihilaria/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-NOMINALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-nominalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-OSMOSIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-osmosia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-PORTALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-portalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-PROBALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-probalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-REVELIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-revelia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-SIGILIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-sigilia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-SPECULARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-specularia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-TRAMESTRA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-tramestra/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-TRIANGULIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-triangulia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-VESTIGIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-vestigia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-VIGILARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-vigilaria/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-VINCULARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-vincularia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SK-VIRIDALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-viridalia/SKILL.md",
+      "status": "active",
+      "summary": "Nyamagia skill imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-CONCORDIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/concordia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-CONSECRALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/consecralia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-ESPORIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/esporia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-ESTRATIGRAFIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/estratigrafia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-FERRALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/ferralia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-FIRMALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/firmalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-GERMINIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/germinia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-GLOSARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/glosaria.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-GREGARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/gregaria.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-MATRICIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/matricia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-METABOLIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/metabolia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-MNEMOSIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/mnemosia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-MORALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/moralia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-NEXALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/nexalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-NIHILARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/nihilaria.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-NOMINALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/nominalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-OSMOSIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/osmosia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-PORTALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/portalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-PROBALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/probalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-REVELIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/revelia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-SATURIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/saturia.md",
+      "status": "active",
+      "summary": "Repeat Germinia over a finite evidence frontier until saturation or an honest partial stop."
+    },
+    {
+      "id": "SP-SIGILIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/sigilia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-SPECULARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/specularia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-TRAMESTRA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/tramestra.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-TRIANGULIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/triangulia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-VESTIGIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/vestigia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-VIGILARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/vigilaria.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-VINCULARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/vincularia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "SP-VIRIDALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/viridalia.md",
+      "status": "active",
+      "summary": "Nyamagia spell imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ALIVE-VS-FOSSILIZED",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/alive-vs-fossilized.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ALWAYS-AN-ANSWER",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/always-an-answer.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ATROPHY-CRUTCH",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/atrophy-crutch.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-CHARACTERIZATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/characterization.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-CHECK-SHAPE-FIRST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/check-shape-first.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-COMMITMENT-NOT-COMPLIANCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/commitment-not-compliance.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-COMPENSATE-NOT-DELETE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/compensate-not-delete.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-COMPENSATING-FEEDBACK",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/compensating-feedback.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-COMPOSITION-OVER-INHERITANCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/composition-over-inheritance.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-CONSENTED-DISTILLATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/consented-distillation.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-CREATIVE-TENSION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/creative-tension.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-CUT-AND-SUTURE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/cut-and-suture.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-DEFENSIVE-ROUTINES",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/defensive-routines.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-DELAYED-BACKFIRE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/delayed-backfire.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-DETECT-GAMING",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/detect-gaming.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-DISTANT-CAUSE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/distant-cause.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ENCAPSULATE-VARIATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/encapsulate-variation.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ENGINE-IS-A-DETAIL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/engine-is-a-detail.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ERODING-GOALS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/eroding-goals.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ESCALATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/escalation.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-ESPOUSED-VS-IN-USE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/espoused-vs-in-use.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-EXPORT-DOUBLE-READ",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/export-double-read.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-FALSE-DILEMMA",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/false-dilemma.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-FASTER-IS-SLOWER",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/faster-is-slower.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-FREEDOM-TEST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/freedom-test.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-GRAPH-GROWTH-LIMIT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/graph-growth-limit.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-HISTORY-LIVE-HANDOFF",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/history-live-handoff.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-IDENTITY-AS-PATTERN",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/identity-as-pattern.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-INTEGRATION-LEGIBILITY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/integration-legibility.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-IRREDUCIBLE-CONFLICT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/irreducible-conflict.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-KEEP-THE-QUESTION-OPEN",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/keep-the-question-open.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-LUCID-FIRE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/lucid-fire.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-MAP-NOT-PROPHECY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/map-not-prophecy.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-MEMORY-AS-VACCINE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/memory-as-vaccine.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-METAMORPHIC-TESTING",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/metamorphic-testing.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-MILESTONE-CONSOLIDATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/milestone-consolidation.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-NAME-IS-A-MAP",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/name-is-a-map.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-NO-BLAME",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/no-blame.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-NONOBVIOUS-LEVERAGE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/nonobvious-leverage.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-NOTHING-MUST-BE-OBEYED",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/nothing-must-be-obeyed.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-PATTERN-SHAPE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/pattern-shape.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-PRECISION-NOT-ACCURACY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/precision-not-accuracy.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-PRESENCE-SHADOWS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/presence-shadows.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-PRESENCE-STRUCTURAL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/presence-structural.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-PROGRAM-TO-CONTRACT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/program-to-contract.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-REAL-REQUEST-FIRST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/real-request-first.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-RECOVERABLE-LONG-RUNNING-WORK",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/recoverable-long-running-work.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-RECURRING-PATCH",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/recurring-patch.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SHADOW-PRICE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/shadow-price.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SHARED-COMMONS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/shared-commons.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SOLID-HEURISTICS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/solid-heuristics.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-STAGGERED-COMMITMENTS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/staggered-commitments.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-STREETLIGHT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/streetlight.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-STRUCTURE-ENABLES-FLOW",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/structure-enables-flow.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SUCCESS-TO-SUCCESSFUL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/success-to-successful.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SWIM-DONT-NARRATE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/swim-dont-narrate.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-SYSTEM-INTEGRITY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/system-integrity.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-THREE-REGISTERS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/three-registers.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-THREE-TOLERANCES",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/three-tolerances.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-THRESHOLD-HONESTY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/threshold-honesty.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-TRANSLATE-BY-FUNCTION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/translate-by-function.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-TRUTH-LAYERS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/truth-layers.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-TRUTH-SALIENCE-ACTIVATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/truth-salience-activation.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-UNDEAD-LOOPS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/undead-loops.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-UNDERINVESTED-VISION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/underinvested-vision.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-VERIFY-WITHOUT-ORACLE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/verify-without-oracle.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-WHO-PAYS-UNCERTAINTY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/who-pays-uncertainty.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-WRITTEN-PERMANENCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/written-permanence.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TE-YESTERDAYS-SOLUTIONS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/yesterdays-solutions.md",
+      "status": "active",
+      "summary": "Nyamagia tesela imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TESELAS",
+      "kind": "guidance",
+      "path": ".agents/nyamagia/teselas/README.md",
+      "status": "active",
+      "summary": "Nyamagia guidance imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TOOL-CORE",
+      "kind": "tool",
+      "path": ".agents/nyamagia/tools/core.py",
+      "status": "active",
+      "summary": "Nyamagia tool imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TOOL-NYAMAGIA",
+      "kind": "tool",
+      "path": ".agents/nyamagia/tools/nyamagia.py",
+      "status": "active",
+      "summary": "Nyamagia tool imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TOOL-README",
+      "kind": "guidance",
+      "path": ".agents/nyamagia/tools/README.md",
+      "status": "active",
+      "summary": "Usage and integrity limits of the local Nyamagia bookkeeping runtime."
+    },
+    {
+      "id": "TPL-ADOPTION-MAP",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/adoption-map.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-CONTRACT",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/contract.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-HARVEST",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/harvest.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-PROPOSAL-SPEC",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/proposal-spec.json",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-REALEMA",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/realema.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-RECIPE",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/recipe.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-REVIEW",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/review.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-TESELA",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/tesela.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-TICKET",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/ticket.md",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "TPL-WORK-UNIT-NOTES",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/work-unit-notes.json",
+      "status": "active",
+      "summary": "Nyamagia template imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-ADOPTION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/adoption.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-DELIBERATIVE",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/deliberative.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-HARVEST",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/harvest.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-HARVEST-CARNIVAL",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/harvest-carnival.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-HEALER",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/healer.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-INTENTION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/intention.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-POSTURA-AL-CIERRE",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/postura-al-cierre.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-PROSPECCION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/prospeccion.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-RECONCILIATION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/reconciliation.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    },
+    {
+      "id": "WF-TEMPLATE-RECONCILIATION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/template-reconciliation.md",
+      "status": "active",
+      "summary": "Nyamagia workflow imported from the verified 0.5.4 seed."
+    }
+  ],
+  "schema": "nyamagia.registry/v1",
+  "source_manifest_sha256": "70e202f9fc6d961095da5b1a132a62f1930129c65d4c4c9f420d2a3bf80e7f8c",
+  "version": "0.5.4-reception.2"
+}

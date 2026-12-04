@@ -1,0 +1,69 @@
+{
+  "agent_assessment": {
+    "reasons": [
+      "A separate outer spell makes the requested repetition explicit while preserving Germinia's one-pass closure.",
+      "A shared finite budget, evidence frontier and zero-delta final pass give the loop a falsifiable termination rule.",
+      "The design reuses current grammar and prospection semantics instead of changing Germinia or adding recursive authority."
+    ],
+    "reservations": [
+      "The spell is experimental because it has not yet been executed in this repository.",
+      "Saturation is always relative to a declared scope and evidence snapshot; it cannot establish that no undiscovered pattern exists.",
+      "The default three-pass, twelve-source budget must be evaluated during the first real use."
+    ],
+    "status": "supported-with-conditions"
+  },
+  "approval": {
+    "at": "2026-12-04T22:03:16+00:00",
+    "by": "Miyu",
+    "digest": "9177848851b631544561c78d6f4456943b50f1c4fc74a0a9211da6c156e053a8",
+    "evidence": "Aprobación explícita en la conversación activa: 'apruebo saturia, y saturia!'",
+    "scope": "This exact proposal only; no future, remote or host permissions implied."
+  },
+  "changes": [
+    {
+      "after_hash": "5c68dc296415b0fde14044dca494eaa268ce24cf437a3d28ed67a22a570dc43c",
+      "before_hash": null,
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/spells/saturia.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Add the experimental Saturia spell with a finite shared budget, delta rule, fixed-point closure and resumable partial states."
+    },
+    {
+      "after_hash": "63db5f9c6f24993e83a0185c61c882c223ae3ff7aba56819429826d58eb86081",
+      "before_hash": null,
+      "enrollment_reason": "The adapter is required for host discovery of the proposed spell and contains normative invocation and termination rules.",
+      "path": ".agents/skills/nyamagia-saturia/SKILL.md",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Add the host adapter that routes exhaustive Germinia requests to Saturia without expanding authority."
+    },
+    {
+      "after_hash": "3ba9c3f6fc3c33766284f7fb174f4e3cb171c4e549ba71973c9067f92856c03c",
+      "before_hash": "d024fdc0fd6c10bb4ceef031e8c89aa4a5e5d40de09b349cffcf8a29129f9e54",
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/registry.json",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Register Saturia, its host adapter and typed relationships to Germinia and prospection."
+    }
+  ],
+  "decision_group": "saturia-spell-adapter-and-registry",
+  "id": "P-e407097c7ae044f6",
+  "impact": "If separately authorized and applied, this adds an experimental spell plus its host skill adapter and registry relationships. It can run multiple Germinia passes under one shared finite budget, but cannot activate its own outputs or claim universal exhaustion.",
+  "mode": "evolve",
+  "reason": "Miyu explicitly requested a spell that repeats Germinia until it determines that no useful candidates remain. The existing Germinia contract closes after one pending seed, while prospection already provides bounded rounds and honest partial closure. Saturia composes those rules without introducing unbounded self-recursion.",
+  "schema": "nyamagia.decision/v2",
+  "template_review": {
+    "assessment": "No template change is needed. The contract template already requires scope, authority, termination and evidence; prospection already supplies the bounded frontier and budget semantics reused here. INDEX and GRAMMAR need no new syntax because ordinary spell invocation and natural-language aliases already cover Saturia.",
+    "paths": [
+      ".agents/nyamagia/templates/contract.md",
+      ".agents/nyamagia/workflows/prospeccion.md"
+    ]
+  },
+  "title": "Add Saturia, a bounded fixed-point loop around Germinia",
+  "unresolved_drift": []
+}

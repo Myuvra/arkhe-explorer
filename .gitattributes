@@ -1,0 +1,14 @@
+# Keep repository text bytes stable across Windows and Unix clones.
+* text=auto eol=lf
+
+# Preserve binary assets without text conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.zip binary
+*.pdf binary
+*.mp3 binary
+*.wav binary

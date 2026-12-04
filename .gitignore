@@ -1,0 +1,17 @@
+# JavaScript dependencies and generated frontend output
+node_modules/
+dist/
+
+# Rust and Tauri build output
+target/
+src-tauri/target/
+
+# Nyamagia worktree-local recovery receipts
+.nyamagia/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# Local logs
+*.log

@@ -1,0 +1,98 @@
+{
+  "schema": "nyamagia.proposal-spec/v2",
+  "title": "Complete the received Nyamagia entry surface",
+  "reason": "Saturia's first bounded run found six broken local links in the active index and adoption workflow. The seed scrub ledger confirms that the personal manifesto was deliberately excluded, while the manifest declares LICENSE and NOTICE as traveling files. SPELLBOOK.md and tools/README.md are active documented dependencies but were absent from the seed tree and exclusion ledger.",
+  "impact": "If separately authorized, this preserves the received license and notice bytes at their promised local paths, replaces stale personal-manifest references with the receiving workspace identity, adds a registry-derived short spell catalog and a runtime guide, and registers those active documents. It changes no spell authority and activates no harvested candidate.",
+  "decision_group": "received-nyamagia-entry-surface-completeness",
+  "evidence": [
+    {
+      "source": ".agents/nyamagia/INDEX.md and .agents/nyamagia/workflows/adoption.md",
+      "observation": "The active entry surface contains six links whose resolved local targets do not exist.",
+      "limit": "The check covered the declared reception and discovery surface, not every Markdown file in the repository."
+    },
+    {
+      "source": "nyamagia-seed-0.5.4/SCRUB-LEDGER.md",
+      "observation": "NY-MANIFESTO was deliberately dropped; the receiver must not reconstruct it as traveled identity.",
+      "limit": "The ledger does not explain the missing spellbook or runtime guide."
+    },
+    {
+      "source": "nyamagia-seed-0.5.4/manifest.json",
+      "observation": "LICENSE and NOTICE.md are declared distribution license files, while the manifesto, spellbook and runtime guide are absent from the 260 tree nodes.",
+      "limit": "Manifest inclusion establishes packaged bytes, not semantic adoption."
+    },
+    {
+      "source": "nyamagia-seed-0.5.4/NOTICE.md and the installed nyamagia.py --help output",
+      "observation": "The notice requires preservation of attribution; the runtime exposes the commands documented by the proposed local guide.",
+      "limit": "The proposed guide documents current CLI shape and must be revised if that interface changes."
+    }
+  ],
+  "template_review": {
+    "paths": [],
+    "assessment": "No contract, ticket or roadmap template is affected. The proposal repairs entry documentation and received provenance files while retaining the existing adoption and proposal semantics."
+  },
+  "changes": [
+    {
+      "path": ".agents/nyamagia/LICENSE",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/LICENSE",
+      "summary": "Place the byte-preserved MIT license where the active Nyamagia index promises it.",
+      "enroll": {
+        "mode": "file"
+      },
+      "enrollment_reason": "The received license is a legally significant provenance record linked by the active entry surface and must remain byte-verifiable."
+    },
+    {
+      "path": ".agents/nyamagia/NOTICE.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/NOTICE.md",
+      "summary": "Place the byte-preserved provenance and attribution notice where the active index promises it.",
+      "enroll": {
+        "mode": "file"
+      },
+      "enrollment_reason": "The received notice records authorship, distribution scope and preservation requirements and is linked by the active entry surface."
+    },
+    {
+      "path": ".agents/nyamagia/SPELLBOOK.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/SPELLBOOK.md",
+      "summary": "Add the short catalog promised by INDEX, generated from active spell nodes without granting authority."
+    },
+    {
+      "path": ".agents/nyamagia/tools/README.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/tools-README.md",
+      "summary": "Document the installed runtime commands, proposal lifecycle, recovery path and integrity limits."
+    },
+    {
+      "path": ".agents/nyamagia/INDEX.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/INDEX.md",
+      "summary": "Replace the dead personal-manifest reference with the receiving identity while retaining the philosophy source."
+    },
+    {
+      "path": ".agents/nyamagia/workflows/adoption.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/adoption.md",
+      "summary": "Make reception consult the receiving workspace identity and explicitly preserve the manifest exclusion."
+    },
+    {
+      "path": ".agents/nyamagia/registry.json",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/reception-completeness/registry.json",
+      "summary": "Register the restored provenance records, catalog, runtime guide and their typed entry relationships."
+    }
+  ],
+  "agent_assessment": {
+    "status": "supported-with-conditions",
+    "reasons": [
+      "The proposal directly repairs observed broken entry paths instead of inventing a new spell for an existing documentation responsibility.",
+      "It preserves LICENSE and NOTICE bytes exactly as received and keeps the intentional personal-manifest exclusion visible.",
+      "The spell catalog is derived from active registry nodes and the runtime guide matches the installed CLI help."
+    ],
+    "reservations": [
+      "The source NOTICE contains distribution-context links that are preserved byte-for-byte and may not resolve from its installed location.",
+      "The spellbook is intentionally a short routing catalog; canonical spell contracts remain the authoritative definitions.",
+      "This proposal repairs only the bounded reception/discovery surface examined by the first Saturia run."
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "nyamagia.proposal-spec/v2",
+  "title": "Add Saturia, a bounded fixed-point loop around Germinia",
+  "reason": "Miyu explicitly requested a spell that repeats Germinia until it determines that no useful candidates remain. The existing Germinia contract closes after one pending seed, while prospection already provides bounded rounds and honest partial closure. Saturia composes those rules without introducing unbounded self-recursion.",
+  "impact": "If separately authorized and applied, this adds an experimental spell plus its host skill adapter and registry relationships. It can run multiple Germinia passes under one shared finite budget, but cannot activate its own outputs or claim universal exhaustion.",
+  "decision_group": "saturia-spell-adapter-and-registry",
+  "evidence": [
+    {
+      "source": "Miyu's request in the active conversation on 2026-12-04",
+      "observation": "Requested a spell that loops Germinia until it determines there is nothing else.",
+      "limit": "The request is design authority and motivation, not evidence that the loop has already worked."
+    },
+    {
+      "source": ".agents/nyamagia/spells/germinia.md",
+      "observation": "Germinia prepares inactive proposals and a pass ends after recording a pending seed.",
+      "limit": "Saturia must remain outside the inner pass and must not auto-activate or re-harvest its outputs."
+    },
+    {
+      "source": ".agents/nyamagia/workflows/prospeccion.md",
+      "observation": "Prospection already defines shared budgets, source/question deduplication, useful-evidence exhaustion and resumable partial closure.",
+      "limit": "No finite run proves that no future source or repository change can reveal another candidate."
+    }
+  ],
+  "template_review": {
+    "paths": [
+      ".agents/nyamagia/templates/contract.md",
+      ".agents/nyamagia/workflows/prospeccion.md"
+    ],
+    "assessment": "No template change is needed. The contract template already requires scope, authority, termination and evidence; prospection already supplies the bounded frontier and budget semantics reused here. INDEX and GRAMMAR need no new syntax because ordinary spell invocation and natural-language aliases already cover Saturia."
+  },
+  "changes": [
+    {
+      "path": ".agents/nyamagia/spells/saturia.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/saturia/spell.md",
+      "summary": "Add the experimental Saturia spell with a finite shared budget, delta rule, fixed-point closure and resumable partial states."
+    },
+    {
+      "path": ".agents/skills/nyamagia-saturia/SKILL.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/saturia/skill.md",
+      "summary": "Add the host adapter that routes exhaustive Germinia requests to Saturia without expanding authority.",
+      "enroll": {
+        "mode": "file"
+      },
+      "enrollment_reason": "The adapter is required for host discovery of the proposed spell and contains normative invocation and termination rules."
+    },
+    {
+      "path": ".agents/nyamagia/registry.json",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/saturia/registry.json",
+      "summary": "Register Saturia, its host adapter and typed relationships to Germinia and prospection."
+    }
+  ],
+  "agent_assessment": {
+    "status": "supported-with-conditions",
+    "reasons": [
+      "A separate outer spell makes the requested repetition explicit while preserving Germinia's one-pass closure.",
+      "A shared finite budget, evidence frontier and zero-delta final pass give the loop a falsifiable termination rule.",
+      "The design reuses current grammar and prospection semantics instead of changing Germinia or adding recursive authority."
+    ],
+    "reservations": [
+      "The spell is experimental because it has not yet been executed in this repository.",
+      "Saturation is always relative to a declared scope and evidence snapshot; it cannot establish that no undiscovered pattern exists.",
+      "The default three-pass, twelve-source budget must be evaluated during the first real use."
+    ]
+  }
+}

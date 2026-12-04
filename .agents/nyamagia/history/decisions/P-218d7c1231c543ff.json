@@ -1,0 +1,45 @@
+{
+  "agent_assessment": {
+    "reasons": [
+      "The failure is directly reproduced by a current reviewed proposal and blocks ordinary inspection.",
+      "Configuring both output streams fixes raw text and JSON paths with one localized transport change.",
+      "Backslash replacement preserves a printable diagnostic even if a future stream rejects a character."
+    ],
+    "reservations": [
+      "The first reproduction occurred while PowerShell consumed the command output; validation should cover both direct capture and ordinary terminal use.",
+      "The fix does not change the encoding of files, only process output streams."
+    ],
+    "status": "supported-with-conditions"
+  },
+  "approval": {
+    "at": "2026-12-04T23:28:18+00:00",
+    "by": "Miyu",
+    "digest": "e03aed606e0adeb252540bd2f7a711421fc47463d461019bb4e1c507da4fa9fa",
+    "evidence": "Aprobación explícita en la conversación activa: 'sí las dos'.",
+    "scope": "This exact proposal only; no future, remote or host permissions implied."
+  },
+  "changes": [
+    {
+      "after_hash": "d18047648a8f5ebaa5d6c2718976f0d9842faf61d84b341fb9d3324674598983",
+      "before_hash": "656b29e91b744cee850fd62298a1267d6b298ee9f16505e0ee35ef6be7239f6c",
+      "enrollment_reason": null,
+      "path": ".agents/nyamagia/tools/nyamagia.py",
+      "scope": {
+        "mode": "file"
+      },
+      "summary": "Configure stdout and stderr as UTF-8 before emitting Unicode contracts and JSON on Windows."
+    }
+  ],
+  "decision_group": "nyamagia-runtime-windows-utf8-output",
+  "id": "P-218d7c1231c543ff",
+  "impact": "If separately authorized, nyamagia.py configures stdout and stderr for UTF-8 with backslash replacement before parsing and printing commands. It changes transport encoding only; proposal contents, hashes, command authority and file writes remain unchanged.",
+  "mode": "evolve",
+  "reason": "Saturia's third pass invoked `review` for a current proposal containing the character ō. On this Windows host, nyamagia.py attempted to write ensure_ascii=False JSON through the legacy charmap stream and returned an encoding error instead of the review. The same risk applies to raw spell and Mermaid output.",
+  "schema": "nyamagia.decision/v2",
+  "template_review": {
+    "assessment": "No contract or document template changes. The runtime continues to emit the same semantic content and digests.",
+    "paths": []
+  },
+  "title": "Make Nyamagia CLI output UTF-8 safe on Windows",
+  "unresolved_drift": []
+}
